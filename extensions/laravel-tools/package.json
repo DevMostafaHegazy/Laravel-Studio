@@ -27,7 +27,7 @@
     "@theia/monaco": "1.76.0",
     "@theia/terminal": "1.76.0",
     "@theia/workspace": "1.76.0",
-    "cross-spawn": "^7.0.6",
+    "cross-spawn": "^7.1.2",
     "mysql2": "^3.24.6",
     "pg": "^8.23.1"
   },
